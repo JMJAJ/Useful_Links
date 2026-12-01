@@ -47,6 +47,7 @@
 *   [PhishTank](https://phishtank.org/) - A collaborative clearing house for data and information about phishing on the Internet.
 *   [Maltiverse](https://maltiverse.com/) - An IOC search engine that aggregates data from multiple sources.
 *   [Hudson Rock](https://www.hudsonrock.com/) - A cybercrime intelligence company specializing in data from infostealer malware.
+*   [Dark Radar](https://darkradar.com/) - A threat intelligence platform focused on infostealer logs, with free leak search and an API.
 *   [SOCRadar](https://socradar.io/) - An extended Threat Intelligence (XTI) platform for attack surface management.
 *   [LeakIX](https://leakix.net/) - A search engine that indexes publicly available information from various misconfigured sources.
 
