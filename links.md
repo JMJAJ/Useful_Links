@@ -1,6 +1,6 @@
 # OSINT & Cybersecurity Resource List
 
-**Disclaimer:** Many of these tools are powerful. Always use them responsibly, ethically, and in accordance with local and international laws. Some services may be freemium or require a subscription for full access.
+**Disclaimer:** Many of these tools are powerful. Always use them responsibly, ethically, and in accordance with local and international laws. Some services may be freemium or require a subscription for full access like [Shodan](https://shodan.io) and some not like [GlobeCam](https://globecam.me/).
 
 ## Internet-Wide Scanners & Asset Discovery
 *   [Shodan](https://shodan.io/) - The original search engine for internet-connected devices, servers, and the Internet of Things (IoT).
@@ -91,6 +91,7 @@
 *   [BreachDirectory.org](http://breachdirectory.i2p/) - A search engine for data breaches, accessible via Tor.
 
 ## Geospatial & Location-Based OSINT
+*   [GlobeCam](https://globecam.me/) - Explore publicly accessible live IP cameras worldwide through an interactive globe and map.
 *   [Google Maps](https://maps.google.com/) / [Google Earth](https://www.google.com/earth/) - The standard for street-level and satellite imagery.
 *   [Yandex Maps](https://yandex.com/maps) - Offers high-quality satellite and street-level imagery, especially in Eastern Europe.
 *   [Sentinel Hub](https://www.sentinel-hub.com/explore/eobrowser/) - Provides access to a wide range of satellite imagery from various sources.
