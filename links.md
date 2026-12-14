@@ -57,6 +57,7 @@
 *   [Epieos](https://epieos.com/) - Finds social media accounts associated with an email address.
 *   [That's Them](https://thatsthem.com/) - A reverse phone number and people search engine.
 *   [Pipl](https://pipl.com/) - A professional-grade people search engine for identity verification.
+*   [UserSearch](https://usersearch.com/) - Professional username, email and phone research across public and premium data in one platform. Some username searches need no account; full access requires an approved professional account (18+), and premium data is paid.
 *   [Tinfoleak](https://tinfoleak.com/) - Provides a detailed analysis of a Twitter user's profile and activity.
 *   [TweetDeck](https://tweetdeck.twitter.com/) - An advanced Twitter client for managing multiple accounts and searches.
 *   [Reddit Investigator](http://reddit-user-analyzer.netlify.app/) - Analyzes a Reddit user's comment history and statistics.
